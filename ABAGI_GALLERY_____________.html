@@ -1,0 +1,852 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABAGI GALLERY | پنل مدیریت فروشگاه</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4a95f8650fc228d0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'charcoal-black': '#151515',
+        'ivory-cream': '#F5F1E8',
+        'matte-gold': '#C6A66B',
+        'pure-white': '#FFFFFF',
+        'soft-gray': '#888888',
+        'primary': '#151515',
+        'on-primary': '#FFFFFF',
+        'secondary': '#C6A66B',
+        'on-secondary': '#151515',
+        'accent': '#C6A66B',
+        'on-accent': '#151515',
+        'surface': '#FFFFFF',
+        'on-surface': '#151515',
+        'surface-container-low': '#F5F1E8',
+        'surface-container': '#F4F0E7',
+        'surface-container-high': '#E6E2D9',
+        'on-surface-variant': '#5F5E5E',
+        'outline': '#888888',
+        'outline-variant': '#E6E2D9',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'media-hover': '400ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'media-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'media-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col lg:flex-row">
+
+  <!-- Admin Sidebar (Right in RTL) -->
+  <aside class="w-full lg:w-64 lg:min-h-screen bg-surface-container-low border-b lg:border-b-0 lg:border-l border-outline-variant flex flex-col justify-between p-gutter-lg shrink-0">
+    <div class="flex flex-col gap-gutter-xl">
+      <!-- Brand -->
+      <div class="flex items-center justify-between lg:flex-col lg:items-start gap-1">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-accent shrink-0" aria-hidden="true"></span>
+          <span class="font-headline text-title-lg text-on-surface tracking-wide" dir="ltr" data-design-text-token="title-lg">ABAGI GALLERY</span>
+        </div>
+        <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">پنل مدیریت فروشگاه</span>
+      </div>
+
+      <!-- Navigation -->
+      <nav aria-label="منوی مدیریت" class="flex flex-row lg:flex-col gap-gutter-xs overflow-x-auto">
+        <button type="button" data-tab="dashboard" class="admin-nav-btn flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-lg bg-primary text-on-primary font-label text-label-lg shrink-0 transition duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+          <span data-design-text-token="label-lg">داشبورد و گزارش</span>
+        </button>
+        <button type="button" data-tab="orders" class="admin-nav-btn flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-lg text-on-surface hover:bg-surface font-label text-label-lg shrink-0 transition duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+          <span data-design-text-token="label-lg">سفارش‌ها</span>
+        </button>
+        <button type="button" data-tab="products" class="admin-nav-btn flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-lg text-on-surface hover:bg-surface font-label text-label-lg shrink-0 transition duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">inventory_2</span>
+          <span data-design-text-token="label-lg">محصولات و موجودی</span>
+        </button>
+        <button type="button" data-tab="customers" class="admin-nav-btn flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-lg text-on-surface hover:bg-surface font-label text-label-lg shrink-0 transition duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">group</span>
+          <span data-design-text-token="label-lg">مشتریان</span>
+        </button>
+        <button type="button" data-tab="shipping" class="admin-nav-btn flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-lg text-on-surface hover:bg-surface font-label text-label-lg shrink-0 transition duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_shipping</span>
+          <span data-design-text-token="label-lg">تنظیمات ارسال</span>
+        </button>
+      </nav>
+    </div>
+
+    <!-- Storefront Link -->
+    <div class="hidden lg:flex flex-col gap-gutter-sm pt-gutter-lg border-t border-outline-variant">
+      <a href="../homepage/AbagiGalleryHome.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-lg border border-outline-variant bg-surface text-on-surface hover:bg-surface-container transition duration-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">storefront</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">مشاهده فروشگاه</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="flex-1 flex flex-col min-w-0">
+
+    <!-- Top Action Bar -->
+    <header class="bg-surface border-b border-outline-variant px-page-margin py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex flex-col gap-0.5">
+        <h1 id="page-heading" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">نمای کلی فروشگاه</h1>
+        <p class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">جمعه ۲۸ آذر ۱۴۰۵ — وضعیت لحظه‌ای فروش و سفارش‌ها</p>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="open-add-modal-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-2.5 rounded-full bg-primary text-on-primary hover:opacity-90 active:scale-[0.98] transition duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">افزودن محصول جدید</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 p-page-margin flex flex-col gap-gutter-xl max-w-[1280px] w-full mx-auto">
+
+      <!-- KPI Metrics Grid -->
+      <section id="kpi-section" aria-label="شاخص‌های کلیدی فروش" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-gutter-md items-stretch">
+        <article class="p-gutter-lg rounded-xl border border-outline-variant bg-surface flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">فروش کل آذر ماه</span>
+          <span class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">۱۲۴,۸۵۰,۰۰۰ تومان</span>
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">۱۸٪ رشد نسبت به آبان</span>
+        </article>
+
+        <article class="p-gutter-lg rounded-xl border border-outline-variant bg-surface flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">سفارش‌های در انتظار ارسال</span>
+          <span class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">۷ سفارش</span>
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">۲ مورد پرداخت کارت‌به‌کارت</span>
+        </article>
+
+        <article class="p-gutter-lg rounded-xl border border-outline-variant bg-surface flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">محصولات فعال در گالری</span>
+          <span id="kpi-product-count" class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">۲۴ محصول</span>
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">در ۵ دسته‌بندی اصلی</span>
+        </article>
+
+        <article class="p-gutter-lg rounded-xl border border-outline-variant bg-surface flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">میانگین ارزش سبد خرید</span>
+          <span class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">۳,۱۲۰,۰۰۰ تومان</span>
+          <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">نرخ تبدیل ۳.۴٪</span>
+        </article>
+      </section>
+
+      <!-- Orders Management Table -->
+      <section id="orders-section" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">سفارش‌های اخیر</h2>
+          <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="فیلتر وضعیت سفارش">
+            <button type="button" data-order-filter="all" class="order-filter-btn px-3 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm">همه</button>
+            <button type="button" data-order-filter="pending" class="order-filter-btn px-3 py-1.5 rounded-full border border-outline-variant bg-surface text-on-surface hover:bg-surface-container-low font-label text-label-sm">در حال آماده‌سازی</button>
+            <button type="button" data-order-filter="verify" class="order-filter-btn px-3 py-1.5 rounded-full border border-outline-variant bg-surface text-on-surface hover:bg-surface-container-low font-label text-label-sm">در انتظار تایید فیش</button>
+            <button type="button" data-order-filter="shipped" class="order-filter-btn px-3 py-1.5 rounded-full border border-outline-variant bg-surface text-on-surface hover:bg-surface-container-low font-label text-label-sm">ارسال‌شده</button>
+          </div>
+        </div>
+
+        <div class="rounded-xl border border-outline-variant bg-surface overflow-x-auto">
+          <table class="w-full text-right border-collapse">
+            <thead>
+              <tr class="border-b border-outline-variant bg-surface-container-low">
+                <th class="py-3 px-gutter-md font-label text-label-sm text-on-surface-variant">کد سفارش</th>
+                <th class="py-3 px-gutter-md font-label text-label-sm text-on-surface-variant">مشتری</th>
+                <th class="py-3 px-gutter-md font-label text-label-sm text-on-surface-variant">روش پرداخت</th>
+                <th class="py-3 px-gutter-md font-label text-label-sm text-on-surface-variant">مبلغ</th>
+                <th class="py-3 px-gutter-md font-label text-label-sm text-on-surface-variant">وضعیت</th>
+                <th class="py-3 px-gutter-md font-label text-label-sm text-on-surface-variant">اقدامات</th>
+              </tr>
+            </thead>
+            <tbody id="orders-tbody" class="divide-y divide-outline-variant">
+              <tr class="order-row" data-status="pending" data-order-id="ABG-1405-8429">
+                <td class="py-3.5 px-gutter-md font-title text-title-md text-on-surface tabular-nums" dir="ltr">ABG-1405-8429</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface">سارا رضایی</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface-variant">درگاه شتاب</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface tabular-nums">۴,۹۲۰,۰۰۰ تومان</td>
+                <td class="py-3.5 px-gutter-md order-status-cell">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex px-2.5 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm">
+                    <span data-design-text-token="label-sm">در حال آماده‌سازی</span>
+                  </span>
+                </td>
+                <td class="py-3.5 px-gutter-md order-action-cell">
+                  <button type="button" class="ship-order-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full border border-outline-variant bg-surface text-on-surface hover:bg-surface-container-low font-label text-label-sm transition duration-state-change">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">local_shipping</span>
+                    <span>ثبت ارسال و کد رهگیری</span>
+                  </button>
+                </td>
+              </tr>
+              <tr class="order-row" data-status="verify" data-order-id="ABG-1405-8428">
+                <td class="py-3.5 px-gutter-md font-title text-title-md text-on-surface tabular-nums" dir="ltr">ABG-1405-8428</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface">مریم احمدی</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface-variant">کارت‌به‌کارت</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface tabular-nums">۲,۸۵۰,۰۰۰ تومان</td>
+                <td class="py-3.5 px-gutter-md order-status-cell">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex px-2.5 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm">
+                    <span data-design-text-token="label-sm">در انتظار تایید فیش</span>
+                  </span>
+                </td>
+                <td class="py-3.5 px-gutter-md order-action-cell">
+                  <button type="button" class="verify-receipt-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-primary text-on-primary hover:opacity-90 font-label text-label-sm transition duration-state-change">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">verified</span>
+                    <span>تایید فیش</span>
+                  </button>
+                </td>
+              </tr>
+              <tr class="order-row" data-status="shipped" data-order-id="ABG-1405-8425">
+                <td class="py-3.5 px-gutter-md font-title text-title-md text-on-surface tabular-nums" dir="ltr">ABG-1405-8425</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface">نگار کریمی</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface-variant">درگاه شتاب</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface tabular-nums">۳,۱۰۰,۰۰۰ تومان</td>
+                <td class="py-3.5 px-gutter-md order-status-cell">
+                  <span class="inline-flex px-2.5 py-1 rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-sm">ارسال‌شده</span>
+                </td>
+                <td class="py-3.5 px-gutter-md order-action-cell">
+                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums">کد رهگیری: ۸۹۴۳۲۱۴۵</span>
+                </td>
+              </tr>
+              <tr class="order-row" data-status="shipped" data-order-id="ABG-1405-8421">
+                <td class="py-3.5 px-gutter-md font-title text-title-md text-on-surface tabular-nums" dir="ltr">ABG-1405-8421</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface">هستی موسوی</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface-variant">درگاه شتاب</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface tabular-nums">۱,۹۲۰,۰۰۰ تومان</td>
+                <td class="py-3.5 px-gutter-md order-status-cell">
+                  <span class="inline-flex px-2.5 py-1 rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-sm">تحویل‌شده</span>
+                </td>
+                <td class="py-3.5 px-gutter-md order-action-cell">
+                  <span class="font-label text-label-sm text-on-surface-variant tabular-nums">کد رهگیری: ۸۹۴۱۲۰۹۸</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Products Inventory Table -->
+      <section id="products-section" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-md">
+          <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">مدیریت محصولات و موجودی</h2>
+        </div>
+
+        <div class="rounded-xl border border-outline-variant bg-surface overflow-x-auto">
+          <table class="w-full text-right border-collapse">
+            <thead>
+              <tr class="border-b border-outline-variant bg-surface-container-low">
+                <th class="py-3 px-gutter-md font-label text-label-sm text-on-surface-variant">محصول</th>
+                <th class="py-3 px-gutter-md font-label text-label-sm text-on-surface-variant">دسته‌بندی</th>
+                <th class="py-3 px-gutter-md font-label text-label-sm text-on-surface-variant">قیمت</th>
+                <th class="py-3 px-gutter-md font-label text-label-sm text-on-surface-variant">موجودی</th>
+                <th class="py-3 px-gutter-md font-label text-label-sm text-on-surface-variant">وضعیت نمایش</th>
+                <th class="py-3 px-gutter-md font-label text-label-sm text-on-surface-variant">اقدامات</th>
+              </tr>
+            </thead>
+            <tbody id="inventory-tbody" class="divide-y divide-outline-variant">
+              <tr class="product-row">
+                <td class="py-3 px-gutter-md">
+                  <div class="flex items-center gap-gutter-sm">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJsIo03oOg8q-ZjO01DXvO6mnaRCQP7lDORLFwRPDMXwLzFo1RzrGc33v2PlV0YbiVo_JeauA1d05PeZaAmC01ARPSwA3o14xeqQ86BgV7uPligB7AQohlSw3rRtRmTQ_syYMOJRxujNbBvM1VQS59NHiMhUhhChwsgn4jvizFM1vHpvMRpPS1YflfJTAKn7rw-1hJyuaGdBIJWBR5EzTXQN1w4ib4T13o4qe1q0rcKDCZwTtbLxiFawTXFUq3" alt="گردنبند زنجیری نورا" class="w-10 h-12 object-cover rounded-sm bg-surface-container-low shrink-0" data-stitch-original-src="dff76fa55016e028===../../images/prod_noura_necklace.jpg">
+                    <span class="prod-name-text font-title text-title-md text-on-surface">گردنبند زنجیری نورا</span>
+                  </div>
+                </td>
+                <td class="py-3 px-gutter-md font-body text-body-md text-on-surface-variant">گردنبند</td>
+                <td class="py-3 px-gutter-md font-body text-body-md text-on-surface tabular-nums"><span class="prod-price-text">۲,۸۵۰,۰۰۰</span> تومان</td>
+                <td class="py-3 px-gutter-md font-body text-body-md text-on-surface tabular-nums">۱۲ عدد</td>
+                <td class="py-3 px-gutter-md">
+                  <span class="font-label text-label-sm text-on-surface">فعال در فروشگاه</span>
+                </td>
+                <td class="py-3 px-gutter-md">
+                  <div class="flex items-center gap-gutter-xs">
+                    <button type="button" class="edit-price-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full border border-outline-variant bg-surface text-on-surface hover:bg-surface-container-low font-label text-label-sm transition duration-state-change">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit</span>
+                      <span>تغییر قیمت</span>
+                    </button>
+                    <button type="button" class="remove-prod-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full border border-outline-variant bg-surface text-error hover:bg-surface-container-low font-label text-label-sm transition duration-state-change">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">delete</span>
+                      <span>حذف</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+              <tr class="product-row">
+                <td class="py-3 px-gutter-md">
+                  <div class="flex items-center gap-gutter-sm">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBEZ7ux-7VNBEvL6-aFiNR7HWdK6hnqZ7sIGfzB8s5hDlF7CUFJk2t7j06d75mp0zAmTXHbWFHd0F0daweiJr2HpRjIvV5evtn2-Ij2nmxV3d5-gGcDE6SjHmnvKFDsoh1zJq9BU7kdJD1MchJ8Bp4ZGKifTjo8jVFAjaiN1kyALdftLSwcMBi8G8Y_j6lojSiuKOS9N7wisoFbnmjGcU4ruShDF93mLgRUyl2ZsZaZrPU3ZHjHb5BxSZNLUkce" alt="گوشواره قطره‌ای درسا" class="w-10 h-12 object-cover rounded-sm bg-surface-container-low shrink-0" data-stitch-original-src="91f6375b20ee3746===../../images/prod_dorsa_earrings.jpg">
+                    <span class="prod-name-text font-title text-title-md text-on-surface">گوشواره قطره‌ای درسا</span>
+                  </div>
+                </td>
+                <td class="py-3 px-gutter-md font-body text-body-md text-on-surface-variant">گوشواره</td>
+                <td class="py-3 px-gutter-md font-body text-body-md text-on-surface tabular-nums"><span class="prod-price-text">۱,۹۲۰,۰۰۰</span> تومان</td>
+                <td class="py-3 px-gutter-md font-body text-body-md text-on-surface tabular-nums">۸ عدد</td>
+                <td class="py-3 px-gutter-md">
+                  <span class="font-label text-label-sm text-on-surface">فعال در فروشگاه</span>
+                </td>
+                <td class="py-3 px-gutter-md">
+                  <div class="flex items-center gap-gutter-xs">
+                    <button type="button" class="edit-price-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full border border-outline-variant bg-surface text-on-surface hover:bg-surface-container-low font-label text-label-sm transition duration-state-change">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit</span>
+                      <span>تغییر قیمت</span>
+                    </button>
+                    <button type="button" class="remove-prod-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full border border-outline-variant bg-surface text-error hover:bg-surface-container-low font-label text-label-sm transition duration-state-change">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">delete</span>
+                      <span>حذف</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+              <tr class="product-row">
+                <td class="py-3 px-gutter-md">
+                  <div class="flex items-center gap-gutter-sm">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5LoofUkyYA2rhiC3523OhKJ17-yE66i3yEeDL11LNnsxiYtSmF6RU-d54tbeWDiipEuxn28usHZNXECC7c2_mT9mG3b7ooP9xlbWea-pSgkqllJghwHolS_g39QS2HE43U9HPTbLUdaCztBJsbAFQS6qYJa4KisJptPZEFyf4FVNJB6rFcOY8Yl1hvqaEI0snrQFy27aluhp54c1T5hvwN6s-6GcMKcvWYXSJYgUvs9So_mKu8lNNgkZj" alt="انگشتر مروارید پریسا" class="w-10 h-12 object-cover rounded-sm bg-surface-container-low shrink-0" data-stitch-original-src="b8aa4d9a9aa2b440===../../images/prod_parisa_ring.jpg">
+                    <span class="prod-name-text font-title text-title-md text-on-surface">انگشتر مروارید پریسا</span>
+                  </div>
+                </td>
+                <td class="py-3 px-gutter-md font-body text-body-md text-on-surface-variant">انگشتر</td>
+                <td class="py-3 px-gutter-md font-body text-body-md text-on-surface tabular-nums"><span class="prod-price-text">۱,۶۵۰,۰۰۰</span> تومان</td>
+                <td class="py-3 px-gutter-md font-body text-body-md text-on-surface tabular-nums">۵ عدد</td>
+                <td class="py-3 px-gutter-md">
+                  <span class="font-label text-label-sm text-on-surface">فعال در فروشگاه</span>
+                </td>
+                <td class="py-3 px-gutter-md">
+                  <div class="flex items-center gap-gutter-xs">
+                    <button type="button" class="edit-price-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full border border-outline-variant bg-surface text-on-surface hover:bg-surface-container-low font-label text-label-sm transition duration-state-change">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit</span>
+                      <span>تغییر قیمت</span>
+                    </button>
+                    <button type="button" class="remove-prod-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full border border-outline-variant bg-surface text-error hover:bg-surface-container-low font-label text-label-sm transition duration-state-change">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">delete</span>
+                      <span>حذف</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+              <tr class="product-row">
+                <td class="py-3 px-gutter-md">
+                  <div class="flex items-center gap-gutter-sm">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBD4jCY2b2eYjpuW1CApO2gq6y-vLRB7Y3-lRVny0Mh92co7-3omFsa1vQjNzNlAzl_5piGyVaTtTMqMCAXcFjXFstsbMy_bwCAa2QvQP35_sgwe0O0Lr2mYI53JchqNRxOyxtpv_PzHum4vR9IPMX1YT52aaGuOaT0MH1llAmsryLO4oEt7USa-cbBghXe0IFUcd4R_z6qRf-SYU9OXUpbNiflOMv1x7v64aTyj3SrKA1FoGtjYWR6S4ZnftU" alt="دستبند ظریف سارا" class="w-10 h-12 object-cover rounded-sm bg-surface-container-low shrink-0" data-stitch-original-src="00c1eb8093ed9764===../../images/prod_sara_bracelet.jpg">
+                    <span class="prod-name-text font-title text-title-md text-on-surface">دستبند ظریف سارا</span>
+                  </div>
+                </td>
+                <td class="py-3 px-gutter-md font-body text-body-md text-on-surface-variant">دستبند</td>
+                <td class="py-3 px-gutter-md font-body text-body-md text-on-surface tabular-nums"><span class="prod-price-text">۲,۱۸۰,۰۰۰</span> تومان</td>
+                <td class="py-3 px-gutter-md font-body text-body-md text-on-surface tabular-nums">۹ عدد</td>
+                <td class="py-3 px-gutter-md">
+                  <span class="font-label text-label-sm text-on-surface">فعال در فروشگاه</span>
+                </td>
+                <td class="py-3 px-gutter-md">
+                  <div class="flex items-center gap-gutter-xs">
+                    <button type="button" class="edit-price-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full border border-outline-variant bg-surface text-on-surface hover:bg-surface-container-low font-label text-label-sm transition duration-state-change">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit</span>
+                      <span>تغییر قیمت</span>
+                    </button>
+                    <button type="button" class="remove-prod-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full border border-outline-variant bg-surface text-error hover:bg-surface-container-low font-label text-label-sm transition duration-state-change">
+                      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">delete</span>
+                      <span>حذف</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Customers Section -->
+      <section id="customers-section" hidden class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-md">
+          <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">فهرست مشتریان</h2>
+        </div>
+
+        <div class="rounded-xl border border-outline-variant bg-surface overflow-x-auto">
+          <table class="w-full text-right border-collapse">
+            <thead>
+              <tr class="border-b border-outline-variant bg-surface-container-low">
+                <th class="py-3 px-gutter-md font-label text-label-sm text-on-surface-variant">نام مشتری</th>
+                <th class="py-3 px-gutter-md font-label text-label-sm text-on-surface-variant">شماره تماس</th>
+                <th class="py-3 px-gutter-md font-label text-label-sm text-on-surface-variant">شهر</th>
+                <th class="py-3 px-gutter-md font-label text-label-sm text-on-surface-variant">تعداد سفارش</th>
+                <th class="py-3 px-gutter-md font-label text-label-sm text-on-surface-variant">مجموع خرید</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline-variant">
+              <tr>
+                <td class="py-3.5 px-gutter-md font-title text-title-md text-on-surface">سارا رضایی</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface-variant tabular-nums" dir="ltr">09123456789</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface-variant">تهران</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface tabular-nums">۲ سفارش</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface tabular-nums">۷,۲۵۰,۰۰۰ تومان</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-gutter-md font-title text-title-md text-on-surface">مریم احمدی</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface-variant tabular-nums" dir="ltr">09128841209</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface-variant">اصفهان</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface tabular-nums">۱ سفارش</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface tabular-nums">۲,۸۵۰,۰۰۰ تومان</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-gutter-md font-title text-title-md text-on-surface">نگار کریمی</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface-variant tabular-nums" dir="ltr">09357104482</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface-variant">شیراز</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface tabular-nums">۳ سفارش</td>
+                <td class="py-3.5 px-gutter-md font-body text-body-md text-on-surface tabular-nums">۸,۹۴۰,۰۰۰ تومان</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Shipping Settings Section -->
+      <section id="shipping-section" hidden class="flex flex-col gap-gutter-md">
+        <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">تنظیمات ارسال و بسته‌بندی</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <div class="p-gutter-lg rounded-xl border border-outline-variant bg-surface-container-low flex flex-col gap-gutter-md">
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">پست پیشتاز سراسر کشور</h3>
+            <div class="flex flex-col gap-1.5">
+              <label for="ship-cost" class="font-label text-label-sm text-on-surface-variant">تعرفه ثابت ارسال (تومان)</label>
+              <input id="ship-cost" type="text" value="۱۵۰,۰۰۰" class="rounded-lg border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-0">
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="free-ship-threshold" class="font-label text-label-sm text-on-surface-variant">حداقل خرید برای ارسال رایگان (تومان)</label>
+              <input id="free-ship-threshold" type="text" value="۵,۰۰۰,۰۰۰" class="rounded-lg border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-0">
+            </div>
+          </div>
+
+          <div class="p-gutter-lg rounded-xl border border-outline-variant bg-surface-container-low flex flex-col gap-gutter-md">
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">پیک اختصاصی تهران و بسته‌بندی</h3>
+            <div class="flex flex-col gap-1.5">
+              <label for="tehran-courier" class="font-label text-label-sm text-on-surface-variant">تعرفه پیک اختصاصی تهران (تومان)</label>
+              <input id="tehran-courier" type="text" value="۱۲۰,۰۰۰" class="rounded-lg border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-0">
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="prep-time" class="font-label text-label-sm text-on-surface-variant">زمان آماده‌سازی سفارش</label>
+              <input id="prep-time" type="text" value="۱ روز کاری با جعبه مخمل اختصاصی" class="rounded-lg border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-0">
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Add Product Modal -->
+  <div id="add-product-modal" hidden class="fixed inset-0 z-50 bg-charcoal-black/40 flex items-center justify-center p-gutter-md">
+    <div role="dialog" aria-modal="true" aria-labelledby="modal-title" class="w-full max-w-lg rounded-xl bg-surface border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between">
+        <h2 id="modal-title" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">افزودن محصول جدید</h2>
+        <button id="close-modal-btn" type="button" aria-label="بستن" class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-container-low">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-1.5">
+          <label for="new-prod-name" class="font-label text-label-sm text-on-surface">نام محصول</label>
+          <input id="new-prod-name" type="text" placeholder="مثال: گوشواره مروارید مریم" class="rounded-lg border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-0">
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+          <div class="flex flex-col gap-1.5">
+            <label for="new-prod-cat" class="font-label text-label-sm text-on-surface">دسته‌بندی</label>
+            <select id="new-prod-cat" class="rounded-lg border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-0">
+              <option value="گردنبند">گردنبند</option>
+              <option value="گوشواره">گوشواره</option>
+              <option value="انگشتر">انگشتر</option>
+              <option value="دستبند">دستبند</option>
+              <option value="محصولات دیگر">محصولات دیگر</option>
+            </select>
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label for="new-prod-price" class="font-label text-label-sm text-on-surface">قیمت (تومان)</label>
+            <input id="new-prod-price" type="text" placeholder="۲,۴۰۰,۰۰۰" class="rounded-lg border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-0">
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label for="new-prod-stock" class="font-label text-label-sm text-on-surface">موجودی (عدد)</label>
+            <input id="new-prod-stock" type="text" placeholder="۱۰" class="rounded-lg border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-0">
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm">
+        <button id="cancel-modal-btn" type="button" class="px-gutter-lg py-2.5 rounded-full border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-low">انصراف</button>
+        <button id="save-product-btn" type="button" class="px-gutter-xl py-2.5 rounded-full bg-primary text-on-primary font-label text-label-lg hover:opacity-90">ذخیره محصول</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Edit Price Modal -->
+  <div id="edit-price-modal" hidden class="fixed inset-0 z-50 bg-charcoal-black/40 flex items-center justify-center p-gutter-md">
+    <div role="dialog" aria-modal="true" aria-labelledby="edit-price-modal-title" class="w-full max-w-md rounded-xl bg-surface border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between">
+        <h2 id="edit-price-modal-title" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">تغییر قیمت محصول</h2>
+        <button id="close-price-modal-btn" type="button" aria-label="بستن" class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-container-low">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <p id="edit-price-prod-name" class="font-title text-title-md text-on-surface-variant"></p>
+        <div class="flex flex-col gap-1.5">
+          <label for="edit-price-input" class="font-label text-label-sm text-on-surface">قیمت جدید (تومان)</label>
+          <input id="edit-price-input" type="text" placeholder="۲,۸۵۰,۰۰۰" class="rounded-lg border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-0">
+        </div>
+      </div>
+
+      <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm">
+        <button id="cancel-price-modal-btn" type="button" class="px-gutter-lg py-2.5 rounded-full border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-low">انصراف</button>
+        <button id="save-price-btn" type="button" class="px-gutter-xl py-2.5 rounded-full bg-primary text-on-primary font-label text-label-lg hover:opacity-90">ثبت قیمت جدید</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tracking Code Modal -->
+  <div id="tracking-modal" hidden class="fixed inset-0 z-50 bg-charcoal-black/40 flex items-center justify-center p-gutter-md">
+    <div role="dialog" aria-modal="true" aria-labelledby="tracking-modal-title" class="w-full max-w-md rounded-xl bg-surface border border-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between">
+        <h2 id="tracking-modal-title" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">ثبت ارسال و کد رهگیری</h2>
+        <button id="close-tracking-modal-btn" type="button" aria-label="بستن" class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-container-low">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md">
+        <p id="tracking-order-label" class="font-title text-title-md text-on-surface-variant tabular-nums" dir="ltr"></p>
+        <div class="flex flex-col gap-1.5">
+          <label for="tracking-code-input" class="font-label text-label-sm text-on-surface">کد رهگیری پستی</label>
+          <input id="tracking-code-input" type="text" placeholder="۸۹۴۳۵۱۲۰" class="rounded-lg border border-outline-variant bg-surface px-gutter-md py-2.5 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:ring-0">
+        </div>
+      </div>
+
+      <div class="flex items-center justify-end gap-gutter-sm pt-gutter-sm">
+        <button id="cancel-tracking-modal-btn" type="button" class="px-gutter-lg py-2.5 rounded-full border border-outline-variant text-on-surface font-label text-label-lg hover:bg-surface-container-low">انصراف</button>
+        <button id="save-tracking-btn" type="button" class="px-gutter-xl py-2.5 rounded-full bg-primary text-on-primary font-label text-label-lg hover:opacity-90">ثبت و ارسال سفارش</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Feedback Toast -->
+  <div id="admin-toast" hidden role="status" aria-live="polite" class="fixed bottom-gutter-lg left-gutter-lg z-50 rounded-full bg-primary text-on-primary px-gutter-lg py-2.5 font-label text-label-sm shadow-lg"></div>
+
+  <script data-stitch-original-script="4ad7c4ccd63c7b89===../../images/cat_necklace.jpg|||c7000fb79b587760===../../images/cat_earrings.jpg|||cec67df19b7aada1===../../images/cat_ring.jpg|||c89fa7f4f533726b===../../images/cat_bracelet.jpg|||d8c451f42f6bd053===../../images/cat_other.jpg|||4ad7c4ccd63c7b89===../../images/cat_necklace.jpg">
+    (function () {
+      var navBtns = document.querySelectorAll('.admin-nav-btn');
+      var kpiSec = document.getElementById('kpi-section');
+      var ordersSec = document.getElementById('orders-section');
+      var productsSec = document.getElementById('products-section');
+      var customersSec = document.getElementById('customers-section');
+      var shippingSec = document.getElementById('shipping-section');
+      var heading = document.getElementById('page-heading');
+
+      navBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var tab = btn.getAttribute('data-tab');
+          navBtns.forEach(function (b) {
+            if (b === btn) {
+              b.className = 'admin-nav-btn flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-lg bg-primary text-on-primary font-label text-label-lg shrink-0 transition duration-state-change';
+            } else {
+              b.className = 'admin-nav-btn flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-lg text-on-surface hover:bg-surface font-label text-label-lg shrink-0 transition duration-state-change';
+            }
+          });
+          if (kpiSec) kpiSec.hidden = tab !== 'dashboard';
+          if (ordersSec) ordersSec.hidden = !(tab === 'dashboard' || tab === 'orders');
+          if (productsSec) productsSec.hidden = !(tab === 'dashboard' || tab === 'products');
+          if (customersSec) customersSec.hidden = tab !== 'customers';
+          if (shippingSec) shippingSec.hidden = tab !== 'shipping';
+          if (heading) {
+            if (tab === 'dashboard') heading.textContent = 'نمای کلی فروشگاه';
+            else if (tab === 'orders') heading.textContent = 'مدیریت سفارش‌ها';
+            else if (tab === 'products') heading.textContent = 'مدیریت محصولات و موجودی';
+            else if (tab === 'customers') heading.textContent = 'فهرست مشتریان';
+            else if (tab === 'shipping') heading.textContent = 'تنظیمات ارسال و بسته‌بندی';
+          }
+        });
+      });
+
+      var filterBtns = document.querySelectorAll('.order-filter-btn');
+      var orderRows = document.querySelectorAll('.order-row');
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var f = btn.getAttribute('data-order-filter');
+          filterBtns.forEach(function (b) {
+            b.className = b === btn
+              ? 'order-filter-btn px-3 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm'
+              : 'order-filter-btn px-3 py-1.5 rounded-full border border-outline-variant bg-surface text-on-surface hover:bg-surface-container-low font-label text-label-sm';
+          });
+          orderRows.forEach(function (row) {
+            row.hidden = !(f === 'all' || row.getAttribute('data-status') === f);
+          });
+        });
+      });
+
+      var ordersTbody = document.getElementById('orders-tbody');
+      var trackingModal = document.getElementById('tracking-modal');
+      var closeTrackingBtn = document.getElementById('close-tracking-modal-btn');
+      var cancelTrackingBtn = document.getElementById('cancel-tracking-modal-btn');
+      var saveTrackingBtn = document.getElementById('save-tracking-btn');
+      var trackingOrderLabel = document.getElementById('tracking-order-label');
+      var trackingCodeInput = document.getElementById('tracking-code-input');
+      var activeOrderRow = null;
+
+      if (closeTrackingBtn && trackingModal) closeTrackingBtn.addEventListener('click', function () { trackingModal.hidden = true; });
+      if (cancelTrackingBtn && trackingModal) cancelTrackingBtn.addEventListener('click', function () { trackingModal.hidden = true; });
+
+      if (ordersTbody) {
+        ordersTbody.addEventListener('click', function (e) {
+          var verifyBtn = e.target.closest('.verify-receipt-btn');
+          if (verifyBtn) {
+            var row = verifyBtn.closest('tr');
+            if (!row) return;
+            row.setAttribute('data-status', 'pending');
+            var statusCell = row.querySelector('.order-status-cell');
+            var actionCell = row.querySelector('.order-action-cell');
+            if (statusCell) {
+              statusCell.innerHTML = '<span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex px-2.5 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm"><span data-design-text-token="label-sm">در حال آماده‌سازی</span></span>';
+            }
+            if (actionCell) {
+              actionCell.innerHTML = '<button type="button" class="ship-order-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full border border-outline-variant bg-surface text-on-surface hover:bg-surface-container-low font-label text-label-sm transition duration-state-change"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">local_shipping</span><span>ثبت ارسال و کد رهگیری</span></button>';
+            }
+            showToast('فیش پرداخت سفارش ' + (row.getAttribute('data-order-id') || '') + ' تایید شد');
+            return;
+          }
+
+          var shipBtn = e.target.closest('.ship-order-btn');
+          if (shipBtn) {
+            var shipRow = shipBtn.closest('tr');
+            if (!shipRow) return;
+            activeOrderRow = shipRow;
+            if (trackingOrderLabel) trackingOrderLabel.textContent = shipRow.getAttribute('data-order-id') || '';
+            if (trackingCodeInput) trackingCodeInput.value = '۸۹۴۳۵۱۲۰';
+            if (trackingModal) trackingModal.hidden = false;
+          }
+        });
+      }
+
+      if (saveTrackingBtn && trackingModal) {
+        saveTrackingBtn.addEventListener('click', function () {
+          if (!activeOrderRow) return;
+          var code = (trackingCodeInput && trackingCodeInput.value.trim()) || '۸۹۴۳۵۱۲۰';
+          activeOrderRow.setAttribute('data-status', 'shipped');
+          var statusCell = activeOrderRow.querySelector('.order-status-cell');
+          var actionCell = activeOrderRow.querySelector('.order-action-cell');
+          if (statusCell) {
+            statusCell.innerHTML = '<span class="inline-flex px-2.5 py-1 rounded-full bg-surface-container-low border border-outline-variant text-on-surface font-label text-label-sm">ارسال‌شده</span>';
+          }
+          if (actionCell) {
+            actionCell.innerHTML = '<span class="font-label text-label-sm text-on-surface-variant tabular-nums"></span>';
+            actionCell.querySelector('span').textContent = 'کد رهگیری: ' + code;
+          }
+          showToast('سفارش ' + (activeOrderRow.getAttribute('data-order-id') || '') + ' ارسال شد');
+          trackingModal.hidden = true;
+          activeOrderRow = null;
+        });
+      }
+
+      var toastEl = document.getElementById('admin-toast');
+      var toastTimer = null;
+      function showToast(msg) {
+        if (!toastEl) return;
+        toastEl.textContent = msg;
+        toastEl.hidden = false;
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.hidden = true;
+        }, 2800);
+      }
+
+      var persianDigits = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+      function toPersianNum(num) {
+        return String(num).replace(/\d/g, function (d) { return persianDigits[Number(d)]; });
+      }
+
+      var activeProductCount = 24;
+      var kpiProductCountEl = document.getElementById('kpi-product-count');
+      function updateKpiCount(delta) {
+        activeProductCount = Math.max(0, activeProductCount + delta);
+        if (kpiProductCountEl) {
+          kpiProductCountEl.textContent = toPersianNum(activeProductCount) + ' محصول';
+        }
+      }
+
+      var catImageMap = {
+        'گردنبند': 'https://lh3.googleusercontent.com/aida/ALJJyrAJy9NCsB-YoYBh18lT2EDmEIO5HgECOpQec2MWMfvVc8X1HlAQ_-S7zXHh3cQ0SfPhtZhOiDexrDInqzaKqkRw7T6-vf9sqpu22DEr6Knm1BaL9tuna6UDwNEEn5sNKoyLv4gQmKRR3C44BLnyAzRzckTAJlGz9_v4jmzTr0SiAFa-QzGd3nc_EWAcqNXyQx2kbQOK25REFOeLjNDjWsjzLpnAfVqId9PjZmHYKdr_GZHh2XFN-A',
+        'گوشواره': 'https://lh3.googleusercontent.com/aida/ALJJyrDdENMtxn03Dsz02P-vGniUX__r8l5OLdLqCIHkYhOdhAD49D8xjxgwDkziZoidNMUPEu5EfxFlK8JZTmaOqeYkQnRt6QYwD6guSA3_2fv3WJ55lbZH3jSzcaosm1FNv7u9qUg099tVqbPZiGq6yPTriqM0EBUDl7Ay1kxst-t6R9I05vwAy5D9zifetsdnbPsK3Oe8MB3i0ls0t0HQzmmwHt4w_yhXmmr8nInVQYvYpsrysivlBQ',
+        'انگشتر': 'https://lh3.googleusercontent.com/aida/ALJJyrDL6_obfI5NjLW63YiORQDR9WqrG6Zrj5fW7yvXXxZFNBGVJjcYS3boFbq5jDBYo1bddBi5Dknnk0M-5UeW76sdU0TkibylRnw447y-__U_ZN_8qXtSbz4ihXa-jVRaya-jQPWE5JL9q1eJOOVLXNp5ush6mp1jiOQ5DsnO8XPLPV9AMVNeSdPeAUG4aHJrQHpHPLIv-5EdNDUgnASgVIywG-ycfdsAM3dWJ2HiQj2vzJrh',
+        'دستبند': 'https://lh3.googleusercontent.com/aida/ALJJyrDm8eZv26j2VFvYxRkr84DGqZcNIaAuHsQQ5CLcsKU2vbnkE2zAohJWzqdr31JRYx6Cg0ydeGpQYXqA9Ma4RSBD1dXBU-oduCMmJc8no1Yykj6w5Sb1p1_cCZGKPP-bzqr6fsR18I2MunMIQrGWIfGGBh7RFX6jBObv0JFD3LKujtrV-NRhBDSeDz89zN9bkPZqO0YNK2N6YPwFKgRt0IX3C4BFwlkdQSxmpEPlSEfp8gVpjtIJTw',
+        'محصولات دیگر': 'https://lh3.googleusercontent.com/aida/ALJJyrB1ljucIgbfTLpQp2sJJ3pYpYyJv08q3Q8LCFp4m7NxGY6RZqYeVW2qHDLpxBTfLOYYNfBDoEpX48WqcxwMS3C-Yvt6kglWS5PELiiJ2IVaiKQTym3-ikJrniuU3HkzyxNNnwrICDEaWhMHDhsho5PrF8re2HREIrClE9w7V9bhDjqf1cJl7YXuGGKCo_Hn7PTpsA-TEa58hYXtTBeFd-LsTWvEXYWi3UJkrhYjCHYvixm5PA'
+      };
+
+      var modal = document.getElementById('add-product-modal');
+      var openBtn = document.getElementById('open-add-modal-btn');
+      var closeBtn = document.getElementById('close-modal-btn');
+      var cancelBtn = document.getElementById('cancel-modal-btn');
+      var saveBtn = document.getElementById('save-product-btn');
+      var tbody = document.getElementById('inventory-tbody');
+
+      if (openBtn && modal) openBtn.addEventListener('click', function () { modal.hidden = false; });
+      if (closeBtn && modal) closeBtn.addEventListener('click', function () { modal.hidden = true; });
+      if (cancelBtn && modal) cancelBtn.addEventListener('click', function () { modal.hidden = true; });
+
+      if (saveBtn && modal && tbody) {
+        saveBtn.addEventListener('click', function () {
+          var nameInput = document.getElementById('new-prod-name');
+          var catInput = document.getElementById('new-prod-cat');
+          var priceInput = document.getElementById('new-prod-price');
+          var stockInput = document.getElementById('new-prod-stock');
+          var name = (nameInput && nameInput.value.trim()) || 'محصول جدید گالری';
+          var cat = (catInput && catInput.value) || 'گردنبند';
+          var price = (priceInput && priceInput.value.trim()) || '۲,۴۰۰,۰۰۰';
+          var stock = (stockInput && stockInput.value.trim()) || '۱۰';
+          var imgSrc = catImageMap[cat] || 'https://lh3.googleusercontent.com/aida/ALJJyrAJy9NCsB-YoYBh18lT2EDmEIO5HgECOpQec2MWMfvVc8X1HlAQ_-S7zXHh3cQ0SfPhtZhOiDexrDInqzaKqkRw7T6-vf9sqpu22DEr6Knm1BaL9tuna6UDwNEEn5sNKoyLv4gQmKRR3C44BLnyAzRzckTAJlGz9_v4jmzTr0SiAFa-QzGd3nc_EWAcqNXyQx2kbQOK25REFOeLjNDjWsjzLpnAfVqId9PjZmHYKdr_GZHh2XFN-A';
+
+          var tr = document.createElement('tr');
+          tr.className = 'product-row';
+          tr.innerHTML =
+            '<td class="py-3 px-gutter-md"><div class="flex items-center gap-gutter-sm"><img src="" alt="" class="w-10 h-12 object-cover rounded-sm bg-surface-container-low shrink-0"><span class="prod-name-text font-title text-title-md text-on-surface"></span></div></td>' +
+            '<td class="py-3 px-gutter-md font-body text-body-md text-on-surface-variant"></td>' +
+            '<td class="py-3 px-gutter-md font-body text-body-md text-on-surface tabular-nums"><span class="prod-price-text"></span> تومان</td>' +
+            '<td class="py-3 px-gutter-md font-body text-body-md text-on-surface tabular-nums"></td>' +
+            '<td class="py-3 px-gutter-md"><span class="font-label text-label-sm text-on-surface">فعال در فروشگاه</span></td>' +
+            '<td class="py-3 px-gutter-md"><div class="flex items-center gap-gutter-xs">' +
+              '<button type="button" class="edit-price-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full border border-outline-variant bg-surface text-on-surface hover:bg-surface-container-low font-label text-label-sm transition duration-state-change"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">edit</span><span>تغییر قیمت</span></button>' +
+              '<button type="button" class="remove-prod-btn inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full border border-outline-variant bg-surface text-error hover:bg-surface-container-low font-label text-label-sm transition duration-state-change"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">delete</span><span>حذف</span></button>' +
+            '</div></td>';
+          var imgEl = tr.querySelector('img');
+          imgEl.src = imgSrc;
+          imgEl.alt = name;
+          tr.querySelector('.prod-name-text').textContent = name;
+          tr.querySelectorAll('td')[1].textContent = cat;
+          tr.querySelector('.prod-price-text').textContent = price;
+          tr.querySelectorAll('td')[3].textContent = stock + ' عدد';
+          tbody.prepend(tr);
+          updateKpiCount(1);
+          modal.hidden = true;
+          if (nameInput) nameInput.value = '';
+          if (priceInput) priceInput.value = '';
+          if (stockInput) stockInput.value = '';
+          showToast('محصول «' + name + '» به فروشگاه اضافه شد');
+        });
+      }
+
+      var priceModal = document.getElementById('edit-price-modal');
+      var closePriceModalBtn = document.getElementById('close-price-modal-btn');
+      var cancelPriceModalBtn = document.getElementById('cancel-price-modal-btn');
+      var savePriceBtn = document.getElementById('save-price-btn');
+      var editPriceProdName = document.getElementById('edit-price-prod-name');
+      var editPriceInput = document.getElementById('edit-price-input');
+      var activePriceRow = null;
+
+      if (closePriceModalBtn && priceModal) closePriceModalBtn.addEventListener('click', function () { priceModal.hidden = true; });
+      if (cancelPriceModalBtn && priceModal) cancelPriceModalBtn.addEventListener('click', function () { priceModal.hidden = true; });
+
+      if (tbody) {
+        tbody.addEventListener('click', function (e) {
+          var editBtn = e.target.closest('.edit-price-btn');
+          if (editBtn) {
+            var row = editBtn.closest('tr');
+            if (!row) return;
+            activePriceRow = row;
+            var nameEl = row.querySelector('.prod-name-text');
+            var priceEl = row.querySelector('.prod-price-text');
+            if (editPriceProdName) editPriceProdName.textContent = nameEl ? nameEl.textContent : '';
+            if (editPriceInput) editPriceInput.value = priceEl ? priceEl.textContent.trim() : '';
+            if (priceModal) priceModal.hidden = false;
+            return;
+          }
+
+          var removeBtn = e.target.closest('.remove-prod-btn');
+          if (removeBtn) {
+            var rowToRemove = removeBtn.closest('tr');
+            if (!rowToRemove) return;
+            var removedNameEl = rowToRemove.querySelector('.prod-name-text');
+            var removedName = removedNameEl ? removedNameEl.textContent : 'محصول';
+            rowToRemove.remove();
+            updateKpiCount(-1);
+            showToast('محصول «' + removedName + '» حذف شد');
+          }
+        });
+      }
+
+      if (savePriceBtn && priceModal) {
+        savePriceBtn.addEventListener('click', function () {
+          if (!activePriceRow) return;
+          var newPrice = editPriceInput && editPriceInput.value.trim();
+          if (newPrice) {
+            var priceEl = activePriceRow.querySelector('.prod-price-text');
+            if (priceEl) priceEl.textContent = newPrice;
+            var nameEl = activePriceRow.querySelector('.prod-name-text');
+            showToast('قیمت «' + (nameEl ? nameEl.textContent : 'محصول') + '» به‌روزرسانی شد');
+          }
+          priceModal.hidden = true;
+          activePriceRow = null;
+        });
+      }
+    })();
+  </script>
+
+
+
+</body></html>

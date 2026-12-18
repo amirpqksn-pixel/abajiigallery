@@ -1,0 +1,620 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABAGI GALLERY | آباجی گالری — زیورآلات و اکسسوری‌های لوکس</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4a95f8650fc228d0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'charcoal-black': '#151515',
+        'ivory-cream': '#F5F1E8',
+        'matte-gold': '#C6A66B',
+        'pure-white': '#FFFFFF',
+        'soft-gray': '#888888',
+        'primary': '#151515',
+        'on-primary': '#FFFFFF',
+        'secondary': '#C6A66B',
+        'on-secondary': '#151515',
+        'accent': '#C6A66B',
+        'on-accent': '#151515',
+        'surface': '#FFFFFF',
+        'on-surface': '#151515',
+        'surface-container-low': '#F5F1E8',
+        'surface-container': '#F4F0E7',
+        'surface-container-high': '#E6E2D9',
+        'on-surface-variant': '#5F5E5E',
+        'outline': '#888888',
+        'outline-variant': '#E6E2D9',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '46px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'media-hover': '400ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'media-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'media-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-page-margin h-16 md:h-20 flex items-center justify-between gap-gutter-md">
+      <!-- Brand Logo (Right in RTL) -->
+      <a href="#top" class="flex items-center gap-2 shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded-sm">
+        <span class="w-2 h-2 rounded-full bg-accent shrink-0" aria-hidden="true"></span>
+        <span class="font-headline text-title-lg text-on-surface tracking-wide" dir="ltr" data-design-text-token="title-lg">ABAGI GALLERY</span>
+      </a>
+
+      <!-- Main Navigation -->
+      <nav aria-label="دسته‌بندی محصولات" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="#categories" class="font-label text-label-lg text-on-surface hover:text-on-surface-variant transition duration-state-change ease-state-change" data-design-text-token="label-lg">گردنبند</a>
+        <a href="#categories" class="font-label text-label-lg text-on-surface hover:text-on-surface-variant transition duration-state-change ease-state-change" data-design-text-token="label-lg">گوشواره</a>
+        <a href="#categories" class="font-label text-label-lg text-on-surface hover:text-on-surface-variant transition duration-state-change ease-state-change" data-design-text-token="label-lg">انگشتر</a>
+        <a href="#categories" class="font-label text-label-lg text-on-surface hover:text-on-surface-variant transition duration-state-change ease-state-change" data-design-text-token="label-lg">دستبند</a>
+        <a href="#categories" class="font-label text-label-lg text-on-surface hover:text-on-surface-variant transition duration-state-change ease-state-change" data-design-text-token="label-lg">محصولات دیگر</a>
+      </nav>
+
+      <!-- Utility Actions (Left in RTL) -->
+      <div class="flex items-center gap-gutter-xs shrink-0">
+        <!-- COMPONENT: button-icon (Search) -->
+        <button id="search-toggle-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="جست‌وجو در محصولات" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary transition duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+        </button>
+
+        <!-- COMPONENT: button-icon (Account) -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="حساب کاربری" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary transition duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+        </button>
+
+        <!-- COMPONENT: button-icon (Cart) -->
+        <button id="cart-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="سبد خرید، ۲ کالا" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary transition duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+          <!-- COMPONENT: badge-numeric -->
+          <span id="cart-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-1 left-1 inline-flex items-center justify-center min-w-4 h-4 px-1 rounded-full bg-accent text-on-accent font-label text-label-sm tabular-nums">
+            <span id="cart-count-text" data-design-text-token="label-sm">۲</span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Subtle Expandable Search Bar -->
+    <div id="search-drawer" hidden class="border-t border-outline-variant bg-surface">
+      <div class="max-w-[1280px] mx-auto px-page-margin py-gutter-md flex items-center gap-gutter-md">
+        <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">search</span>
+        <input type="search" aria-label="جست‌وجوی گردنبند، گوشواره، انگشتر" placeholder="جست‌وجوی گردنبند، گوشواره، انگشتر..." class="flex-1 bg-transparent border-0 focus:ring-0 font-body text-body-md text-on-surface placeholder:text-on-surface-variant">
+        <button id="search-close-btn" type="button" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface px-2 py-1">بستن</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1">
+
+    <!-- Hero Section -->
+    <section class="bg-surface-container-low border-b border-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-page-margin py-12 md:py-20 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <!-- Hero Editorial Copy -->
+        <div class="lg:col-span-5 flex flex-col items-start gap-gutter-lg order-2 lg:order-1">
+          <span role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-surface border border-outline-variant text-on-surface font-label text-label-sm">
+            <span data-design-text-token="label-sm">کلکسیون جدید پاییز و زمستان</span>
+          </span>
+
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">زیبایی در جزئیات معنا پیدا می‌کند.</h1>
+
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose">دنیایی از ظرافت، سادگی و زیبایی در آباجی گالری.</p>
+
+          <div class="pt-gutter-sm flex flex-wrap items-center gap-gutter-md">
+            <!-- COMPONENT: button-primary -->
+            <a href="#featured-products" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-xl py-3.5 rounded-full bg-primary text-on-primary hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary active:scale-[0.98] transition duration-state-change ease-state-change">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">مشاهده محصولات</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Studio Photography -->
+        <div class="lg:col-span-7 order-1 lg:order-2">
+          <div class="rounded-xl overflow-hidden bg-surface-container border border-outline-variant aspect-[16/10]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCEksN8rpltj00ohgRCW1s8oyg8prB6Sh_8gOLGJAJnnYQYI8B-rPVEXaozw85VY6c4G4wsj5yJDkHWEDbYvx6KlKEOw5GLcogPR4f4Izfqn63U-Hmj4GXEyvTNPr4bR3HlQ9fW6S_HtrG6hOiOhnigCS8wC1hzZV7GOCoEML1vA_EltC1GBf10xDz91pshOhqnIAwJPfnImrqrNgV7UfE9sWATWrbs9O7Y_2P_UL3vAusLOfZ3JA" alt="اکسسوری‌ها و زیورآلات طلایی مینیمال آباجی گالری روی سنگ تراورتن عاجی" class="w-full h-full object-cover" data-stitch-original-src="48c9001fd74b2f6c===../../images/hero_jewelry.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Section (5 Core Categories) -->
+    <section id="categories" class="py-16 md:py-24 bg-surface">
+      <div class="max-w-[1280px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">دسته‌بندی محصولات</h2>
+            <p class="font-body text-body-md text-on-surface-variant text-balance" data-design-text-token="body-md">مجموعه‌های دست‌چین‌شده برای استایل روزمره و لحظه‌های ماندگار</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-gutter-lg items-stretch">
+          <!-- Category 1: گردنبند -->
+          <a href="#featured-products" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col rounded-lg overflow-hidden bg-surface border border-outline-variant hover:border-outline transition duration-surface-enter ease-surface-enter focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <div class="aspect-[3/4] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAJy9NCsB-YoYBh18lT2EDmEIO5HgECOpQec2MWMfvVc8X1HlAQ_-S7zXHh3cQ0SfPhtZhOiDexrDInqzaKqkRw7T6-vf9sqpu22DEr6Knm1BaL9tuna6UDwNEEn5sNKoyLv4gQmKRR3C44BLnyAzRzckTAJlGz9_v4jmzTr0SiAFa-QzGd3nc_EWAcqNXyQx2kbQOK25REFOeLjNDjWsjzLpnAfVqId9PjZmHYKdr_GZHh2XFN-A" alt="گردنبندهای ظریف طلایی آباجی گالری" class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-media-hover ease-media-hover" data-stitch-original-src="4ad7c4ccd63c7b89===../../images/cat_necklace.jpg">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between bg-surface border-t border-outline-variant">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">گردنبند</h3>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:-translate-x-1 transition duration-state-change" aria-hidden="true">arrow_back</span>
+            </div>
+          </a>
+
+          <!-- Category 2: گوشواره -->
+          <a href="#featured-products" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col rounded-lg overflow-hidden bg-surface border border-outline-variant hover:border-outline transition duration-surface-enter ease-surface-enter focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <div class="aspect-[3/4] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDdENMtxn03Dsz02P-vGniUX__r8l5OLdLqCIHkYhOdhAD49D8xjxgwDkziZoidNMUPEu5EfxFlK8JZTmaOqeYkQnRt6QYwD6guSA3_2fv3WJ55lbZH3jSzcaosm1FNv7u9qUg099tVqbPZiGq6yPTriqM0EBUDl7Ay1kxst-t6R9I05vwAy5D9zifetsdnbPsK3Oe8MB3i0ls0t0HQzmmwHt4w_yhXmmr8nInVQYvYpsrysivlBQ" alt="گوشواره‌های مدرن و مینیمال آباجی گالری" class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-media-hover ease-media-hover" data-stitch-original-src="c7000fb79b587760===../../images/cat_earrings.jpg">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between bg-surface border-t border-outline-variant">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">گوشواره</h3>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:-translate-x-1 transition duration-state-change" aria-hidden="true">arrow_back</span>
+            </div>
+          </a>
+
+          <!-- Category 3: انگشتر -->
+          <a href="#featured-products" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col rounded-lg overflow-hidden bg-surface border border-outline-variant hover:border-outline transition duration-surface-enter ease-surface-enter focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <div class="aspect-[3/4] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDL6_obfI5NjLW63YiORQDR9WqrG6Zrj5fW7yvXXxZFNBGVJjcYS3boFbq5jDBYo1bddBi5Dknnk0M-5UeW76sdU0TkibylRnw447y-__U_ZN_8qXtSbz4ihXa-jVRaya-jQPWE5JL9q1eJOOVLXNp5ush6mp1jiOQ5DsnO8XPLPV9AMVNeSdPeAUG4aHJrQHpHPLIv-5EdNDUgnASgVIywG-ycfdsAM3dWJ2HiQj2vzJrh" alt="انگشترهای فانتزی و شیک آباجی گالری" class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-media-hover ease-media-hover" data-stitch-original-src="cec67df19b7aada1===../../images/cat_ring.jpg">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between bg-surface border-t border-outline-variant">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">انگشتر</h3>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:-translate-x-1 transition duration-state-change" aria-hidden="true">arrow_back</span>
+            </div>
+          </a>
+
+          <!-- Category 4: دستبند -->
+          <a href="#featured-products" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col rounded-lg overflow-hidden bg-surface border border-outline-variant hover:border-outline transition duration-surface-enter ease-surface-enter focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <div class="aspect-[3/4] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDm8eZv26j2VFvYxRkr84DGqZcNIaAuHsQQ5CLcsKU2vbnkE2zAohJWzqdr31JRYx6Cg0ydeGpQYXqA9Ma4RSBD1dXBU-oduCMmJc8no1Yykj6w5Sb1p1_cCZGKPP-bzqr6fsR18I2MunMIQrGWIfGGBh7RFX6jBObv0JFD3LKujtrV-NRhBDSeDz89zN9bkPZqO0YNK2N6YPwFKgRt0IX3C4BFwlkdQSxmpEPlSEfp8gVpjtIJTw" alt="دستبندهای طلایی مات آباجی گالری" class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-media-hover ease-media-hover" data-stitch-original-src="c89fa7f4f533726b===../../images/cat_bracelet.jpg">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between bg-surface border-t border-outline-variant">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">دستبند</h3>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:-translate-x-1 transition duration-state-change" aria-hidden="true">arrow_back</span>
+            </div>
+          </a>
+
+          <!-- Category 5: محصولات دیگر -->
+          <a href="#featured-products" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group col-span-2 sm:col-span-1 flex flex-col rounded-lg overflow-hidden bg-surface border border-outline-variant hover:border-outline transition duration-surface-enter ease-surface-enter focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <div class="aspect-[3/4] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1ljucIgbfTLpQp2sJJ3pYpYyJv08q3Q8LCFp4m7NxGY6RZqYeVW2qHDLpxBTfLOYYNfBDoEpX48WqcxwMS3C-Yvt6kglWS5PELiiJ2IVaiKQTym3-ikJrniuU3HkzyxNNnwrICDEaWhMHDhsho5PrF8re2HREIrClE9w7V9bhDjqf1cJl7YXuGGKCo_Hn7PTpsA-TEa58hYXtTBeFd-LsTWvEXYWi3UJkrhYjCHYvixm5PA" alt="اکسسوری‌ها و محصولات دیگر آباجی گالری" class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-media-hover ease-media-hover" data-stitch-original-src="d8c451f42f6bd053===../../images/cat_other.jpg">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between bg-surface border-t border-outline-variant">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">محصولات دیگر</h3>
+              <span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:-translate-x-1 transition duration-state-change" aria-hidden="true">arrow_back</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section id="featured-products" class="py-16 md:py-24 bg-surface border-t border-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">محصولات منتخب</h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">محبوب‌ترین قطعات گالری با آبکاری طلای ۱۸ عیار و طراحی انحصاری</p>
+          </div>
+          <a href="#new-arrivals" class="inline-flex items-center gap-1 font-label text-label-lg text-on-surface hover:text-on-surface-variant transition duration-state-change" data-design-text-token="label-lg">
+            <span>مشاهده همه محصولات</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Featured Product 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col h-full bg-surface rounded-lg border border-outline-variant overflow-hidden transition duration-surface-enter ease-surface-enter hover:border-outline">
+            <div class="relative aspect-[3/4] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJsIo03oOg8q-ZjO01DXvO6mnaRCQP7lDORLFwRPDMXwLzFo1RzrGc33v2PlV0YbiVo_JeauA1d05PeZaAmC01ARPSwA3o14xeqQ86BgV7uPligB7AQohlSw3rRtRmTQ_syYMOJRxujNbBvM1VQS59NHiMhUhhChwsgn4jvizFM1vHpvMRpPS1YflfJTAKn7rw-1hJyuaGdBIJWBR5EzTXQN1w4ib4T13o4qe1q0rcKDCZwTtbLxiFawTXFUq3" alt="گردنبند زنجیری طلایی نورا" class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-media-hover ease-media-hover" data-stitch-original-src="dff76fa55016e028===../../images/prod_noura_necklace.jpg">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm">
+                <span data-design-text-token="label-sm">ویژه</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <header class="flex flex-col gap-1">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">گردنبند زنجیری نورا</h3>
+                <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">۲,۸۵۰,۰۰۰ تومان</p>
+              </header>
+              <footer class="pt-gutter-sm mt-auto flex items-center gap-gutter-sm">
+                <button type="button" class="add-to-cart-btn flex-1 inline-flex items-center justify-center py-2.5 px-3 rounded-full bg-primary text-on-primary hover:opacity-90 active:scale-[0.98] transition duration-state-change" data-product="گردنبند زنجیری نورا">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">افزودن به سبد خرید</span>
+                </button>
+                <a href="#featured-products" class="inline-flex items-center justify-center py-2.5 px-3 rounded-full border border-outline-variant text-on-surface hover:bg-surface-container-low transition duration-state-change">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">مشاهده</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Featured Product 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col h-full bg-surface rounded-lg border border-outline-variant overflow-hidden transition duration-surface-enter ease-surface-enter hover:border-outline">
+            <div class="relative aspect-[3/4] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBEZ7ux-7VNBEvL6-aFiNR7HWdK6hnqZ7sIGfzB8s5hDlF7CUFJk2t7j06d75mp0zAmTXHbWFHd0F0daweiJr2HpRjIvV5evtn2-Ij2nmxV3d5-gGcDE6SjHmnvKFDsoh1zJq9BU7kdJD1MchJ8Bp4ZGKifTjo8jVFAjaiN1kyALdftLSwcMBi8G8Y_j6lojSiuKOS9N7wisoFbnmjGcU4ruShDF93mLgRUyl2ZsZaZrPU3ZHjHb5BxSZNLUkce" alt="گوشواره قطره‌ای درسا" class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-media-hover ease-media-hover" data-stitch-original-src="91f6375b20ee3746===../../images/prod_dorsa_earrings.jpg">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm">
+                <span data-design-text-token="label-sm">جدید</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <header class="flex flex-col gap-1">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">گوشواره قطره‌ای درسا</h3>
+                <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">۱,۹۲۰,۰۰۰ تومان</p>
+              </header>
+              <footer class="pt-gutter-sm mt-auto flex items-center gap-gutter-sm">
+                <button type="button" class="add-to-cart-btn flex-1 inline-flex items-center justify-center py-2.5 px-3 rounded-full bg-primary text-on-primary hover:opacity-90 active:scale-[0.98] transition duration-state-change" data-product="گوشواره قطره‌ای درسا">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">افزودن به سبد خرید</span>
+                </button>
+                <a href="#featured-products" class="inline-flex items-center justify-center py-2.5 px-3 rounded-full border border-outline-variant text-on-surface hover:bg-surface-container-low transition duration-state-change">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">مشاهده</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Featured Product 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col h-full bg-surface rounded-lg border border-outline-variant overflow-hidden transition duration-surface-enter ease-surface-enter hover:border-outline">
+            <div class="relative aspect-[3/4] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5LoofUkyYA2rhiC3523OhKJ17-yE66i3yEeDL11LNnsxiYtSmF6RU-d54tbeWDiipEuxn28usHZNXECC7c2_mT9mG3b7ooP9xlbWea-pSgkqllJghwHolS_g39QS2HE43U9HPTbLUdaCztBJsbAFQS6qYJa4KisJptPZEFyf4FVNJB6rFcOY8Yl1hvqaEI0snrQFy27aluhp54c1T5hvwN6s-6GcMKcvWYXSJYgUvs9So_mKu8lNNgkZj" alt="انگشتر مروارید پریسا" class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-media-hover ease-media-hover" data-stitch-original-src="b8aa4d9a9aa2b440===../../images/prod_parisa_ring.jpg">
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <header class="flex flex-col gap-1">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">انگشتر مروارید پریسا</h3>
+                <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">۱,۶۵۰,۰۰۰ تومان</p>
+              </header>
+              <footer class="pt-gutter-sm mt-auto flex items-center gap-gutter-sm">
+                <button type="button" class="add-to-cart-btn flex-1 inline-flex items-center justify-center py-2.5 px-3 rounded-full bg-primary text-on-primary hover:opacity-90 active:scale-[0.98] transition duration-state-change" data-product="انگشتر مروارید پریسا">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">افزودن به سبد خرید</span>
+                </button>
+                <a href="#featured-products" class="inline-flex items-center justify-center py-2.5 px-3 rounded-full border border-outline-variant text-on-surface hover:bg-surface-container-low transition duration-state-change">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">مشاهده</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Featured Product 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col h-full bg-surface rounded-lg border border-outline-variant overflow-hidden transition duration-surface-enter ease-surface-enter hover:border-outline">
+            <div class="relative aspect-[3/4] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBD4jCY2b2eYjpuW1CApO2gq6y-vLRB7Y3-lRVny0Mh92co7-3omFsa1vQjNzNlAzl_5piGyVaTtTMqMCAXcFjXFstsbMy_bwCAa2QvQP35_sgwe0O0Lr2mYI53JchqNRxOyxtpv_PzHum4vR9IPMX1YT52aaGuOaT0MH1llAmsryLO4oEt7USa-cbBghXe0IFUcd4R_z6qRf-SYU9OXUpbNiflOMv1x7v64aTyj3SrKA1FoGtjYWR6S4ZnftU" alt="دستبند ظریف سارا" class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-media-hover ease-media-hover" data-stitch-original-src="00c1eb8093ed9764===../../images/prod_sara_bracelet.jpg">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm">
+                <span data-design-text-token="label-sm">ویژه</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <header class="flex flex-col gap-1">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">دستبند ظریف سارا</h3>
+                <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">۲,۱۸۰,۰۰۰ تومان</p>
+              </header>
+              <footer class="pt-gutter-sm mt-auto flex items-center gap-gutter-sm">
+                <button type="button" class="add-to-cart-btn flex-1 inline-flex items-center justify-center py-2.5 px-3 rounded-full bg-primary text-on-primary hover:opacity-90 active:scale-[0.98] transition duration-state-change" data-product="دستبند ظریف سارا">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">افزودن به سبد خرید</span>
+                </button>
+                <a href="#featured-products" class="inline-flex items-center justify-center py-2.5 px-3 rounded-full border border-outline-variant text-on-surface hover:bg-surface-container-low transition duration-state-change">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">مشاهده</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Introduction Section -->
+    <section class="py-20 md:py-28 bg-surface-container-low border-y border-outline-variant">
+      <div class="max-w-[960px] mx-auto px-page-margin text-center flex flex-col items-center gap-gutter-lg">
+        <span class="w-12 h-[1px] bg-accent" aria-hidden="true"></span>
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">ABAGI GALLERY | هنر زیبایی در جزئیات</h2>
+        <p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+          آباجی گالری با نگاهی به زیبایی، ظرافت و سادگی، مجموعه‌ای از اکسسوری‌های جذاب را گرد هم آورده است تا هر جزئیات، بیانگر سلیقه و شخصیت شما باشد.
+        </p>
+        <span class="w-12 h-[1px] bg-accent" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <!-- New Arrivals Section -->
+    <section id="new-arrivals" class="py-16 md:py-24 bg-surface">
+      <div class="max-w-[1280px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">جدیدترین محصولات</h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">تازه‌ترین طرح‌های اضافه‌شده به کلکسیون آباجی گالری</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- New Arrival 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col h-full bg-surface rounded-lg border border-outline-variant overflow-hidden transition duration-surface-enter ease-surface-enter hover:border-outline">
+            <div class="relative aspect-[3/4] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAJy9NCsB-YoYBh18lT2EDmEIO5HgECOpQec2MWMfvVc8X1HlAQ_-S7zXHh3cQ0SfPhtZhOiDexrDInqzaKqkRw7T6-vf9sqpu22DEr6Knm1BaL9tuna6UDwNEEn5sNKoyLv4gQmKRR3C44BLnyAzRzckTAJlGz9_v4jmzTr0SiAFa-QzGd3nc_EWAcqNXyQx2kbQOK25REFOeLjNDjWsjzLpnAfVqId9PjZmHYKdr_GZHh2XFN-A" alt="گردنبند مروارید آوا" class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-media-hover ease-media-hover" data-stitch-original-src="4ad7c4ccd63c7b89===../../images/cat_necklace.jpg">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm">
+                <span data-design-text-token="label-sm">جدید</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <header class="flex flex-col gap-1">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">گردنبند مروارید آوا</h3>
+                <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">۳,۱۰۰,۰۰۰ تومان</p>
+              </header>
+              <footer class="pt-gutter-sm mt-auto flex items-center gap-gutter-sm">
+                <button type="button" class="add-to-cart-btn flex-1 inline-flex items-center justify-center py-2.5 px-3 rounded-full bg-primary text-on-primary hover:opacity-90 active:scale-[0.98] transition duration-state-change" data-product="گردنبند مروارید آوا">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">افزودن به سبد خرید</span>
+                </button>
+                <a href="#new-arrivals" class="inline-flex items-center justify-center py-2.5 px-3 rounded-full border border-outline-variant text-on-surface hover:bg-surface-container-low transition duration-state-change">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">مشاهده</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- New Arrival 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col h-full bg-surface rounded-lg border border-outline-variant overflow-hidden transition duration-surface-enter ease-surface-enter hover:border-outline">
+            <div class="relative aspect-[3/4] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDdENMtxn03Dsz02P-vGniUX__r8l5OLdLqCIHkYhOdhAD49D8xjxgwDkziZoidNMUPEu5EfxFlK8JZTmaOqeYkQnRt6QYwD6guSA3_2fv3WJ55lbZH3jSzcaosm1FNv7u9qUg099tVqbPZiGq6yPTriqM0EBUDl7Ay1kxst-t6R9I05vwAy5D9zifetsdnbPsK3Oe8MB3i0ls0t0HQzmmwHt4w_yhXmmr8nInVQYvYpsrysivlBQ" alt="گوشواره حلقه‌ای لیلا" class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-media-hover ease-media-hover" data-stitch-original-src="c7000fb79b587760===../../images/cat_earrings.jpg">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm">
+                <span data-design-text-token="label-sm">جدید</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <header class="flex flex-col gap-1">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">گوشواره حلقه‌ای لیلا</h3>
+                <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">۱,۷۸۰,۰۰۰ تومان</p>
+              </header>
+              <footer class="pt-gutter-sm mt-auto flex items-center gap-gutter-sm">
+                <button type="button" class="add-to-cart-btn flex-1 inline-flex items-center justify-center py-2.5 px-3 rounded-full bg-primary text-on-primary hover:opacity-90 active:scale-[0.98] transition duration-state-change" data-product="گوشواره حلقه‌ای لیلا">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">افزودن به سبد خرید</span>
+                </button>
+                <a href="#new-arrivals" class="inline-flex items-center justify-center py-2.5 px-3 rounded-full border border-outline-variant text-on-surface hover:bg-surface-container-low transition duration-state-change">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">مشاهده</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- New Arrival 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col h-full bg-surface rounded-lg border border-outline-variant overflow-hidden transition duration-surface-enter ease-surface-enter hover:border-outline">
+            <div class="relative aspect-[3/4] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDL6_obfI5NjLW63YiORQDR9WqrG6Zrj5fW7yvXXxZFNBGVJjcYS3boFbq5jDBYo1bddBi5Dknnk0M-5UeW76sdU0TkibylRnw447y-__U_ZN_8qXtSbz4ihXa-jVRaya-jQPWE5JL9q1eJOOVLXNp5ush6mp1jiOQ5DsnO8XPLPV9AMVNeSdPeAUG4aHJrQHpHPLIv-5EdNDUgnASgVIywG-ycfdsAM3dWJ2HiQj2vzJrh" alt="انگشتر مینیمال تارا" class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-media-hover ease-media-hover" data-stitch-original-src="cec67df19b7aada1===../../images/cat_ring.jpg">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm">
+                <span data-design-text-token="label-sm">جدید</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <header class="flex flex-col gap-1">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">انگشتر مینیمال تارا</h3>
+                <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">۱,۴۵۰,۰۰۰ تومان</p>
+              </header>
+              <footer class="pt-gutter-sm mt-auto flex items-center gap-gutter-sm">
+                <button type="button" class="add-to-cart-btn flex-1 inline-flex items-center justify-center py-2.5 px-3 rounded-full bg-primary text-on-primary hover:opacity-90 active:scale-[0.98] transition duration-state-change" data-product="انگشتر مینیمال تارا">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">افزودن به سبد خرید</span>
+                </button>
+                <a href="#new-arrivals" class="inline-flex items-center justify-center py-2.5 px-3 rounded-full border border-outline-variant text-on-surface hover:bg-surface-container-low transition duration-state-change">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">مشاهده</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- New Arrival 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group flex flex-col h-full bg-surface rounded-lg border border-outline-variant overflow-hidden transition duration-surface-enter ease-surface-enter hover:border-outline">
+            <div class="relative aspect-[3/4] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDm8eZv26j2VFvYxRkr84DGqZcNIaAuHsQQ5CLcsKU2vbnkE2zAohJWzqdr31JRYx6Cg0ydeGpQYXqA9Ma4RSBD1dXBU-oduCMmJc8no1Yykj6w5Sb1p1_cCZGKPP-bzqr6fsR18I2MunMIQrGWIfGGBh7RFX6jBObv0JFD3LKujtrV-NRhBDSeDz89zN9bkPZqO0YNK2N6YPwFKgRt0IX3C4BFwlkdQSxmpEPlSEfp8gVpjtIJTw" alt="النگوی طلایی مات نیلوفر" class="w-full h-full object-cover group-hover:scale-[1.03] transition duration-media-hover ease-media-hover" data-stitch-original-src="c89fa7f4f533726b===../../images/cat_bracelet.jpg">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-accent text-on-accent font-label text-label-sm">
+                <span data-design-text-token="label-sm">جدید</span>
+              </span>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <header class="flex flex-col gap-1">
+                <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">النگوی طلایی مات نیلوفر</h3>
+                <p class="font-body text-body-md text-on-surface-variant tabular-nums" data-design-text-token="body-md">۲,۶۹۰,۰۰۰ تومان</p>
+              </header>
+              <footer class="pt-gutter-sm mt-auto flex items-center gap-gutter-sm">
+                <button type="button" class="add-to-cart-btn flex-1 inline-flex items-center justify-center py-2.5 px-3 rounded-full bg-primary text-on-primary hover:opacity-90 active:scale-[0.98] transition duration-state-change" data-product="النگوی طلایی مات نیلوفر">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">افزودن به سبد خرید</span>
+                </button>
+                <a href="#new-arrivals" class="inline-flex items-center justify-center py-2.5 px-3 rounded-full border border-outline-variant text-on-surface hover:bg-surface-container-low transition duration-state-change">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">مشاهده</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Subtle Toast Notification -->
+  <div id="cart-toast" hidden role="status" aria-live="polite" class="fixed bottom-6 left-6 z-50 px-gutter-lg py-3 rounded-full bg-charcoal-black text-on-primary border border-accent flex items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-[18px] text-accent" aria-hidden="true">check_circle</span>
+    <span id="cart-toast-text" class="font-label text-label-sm" data-design-text-token="label-sm">به سبد خرید اضافه شد</span>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-charcoal-black text-on-primary border-t border-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-page-margin py-16 grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+      <!-- Brand Summary -->
+      <div class="md:col-span-4 flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-accent" aria-hidden="true"></span>
+          <span class="font-headline text-title-lg text-on-primary" dir="ltr" data-design-text-token="title-lg">ABAGI GALLERY</span>
+        </div>
+        <p class="font-body text-body-md text-surface-container-high text-pretty max-w-prose" data-design-text-token="body-md">
+          آباجی گالری، خانه اکسسوری‌ها و زیورآلات فانتزی و شیک با الهام از سادگی مدرن، کیفیت ماندگار و ظرافت در تمام جزئیات.
+        </p>
+      </div>
+
+      <!-- Categories Links -->
+      <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-accent" data-design-text-token="title-md">دسته‌بندی‌ها</h3>
+        <ul class="flex flex-col gap-2">
+          <li><a href="#categories" class="font-body text-body-md text-surface-container-high hover:text-on-primary transition duration-state-change">گردنبند</a></li>
+          <li><a href="#categories" class="font-body text-body-md text-surface-container-high hover:text-on-primary transition duration-state-change">گوشواره</a></li>
+          <li><a href="#categories" class="font-body text-body-md text-surface-container-high hover:text-on-primary transition duration-state-change">انگشتر</a></li>
+          <li><a href="#categories" class="font-body text-body-md text-surface-container-high hover:text-on-primary transition duration-state-change">دستبند</a></li>
+          <li><a href="#categories" class="font-body text-body-md text-surface-container-high hover:text-on-primary transition duration-state-change">محصولات دیگر</a></li>
+        </ul>
+      </div>
+
+      <!-- Customer Guide & Policies -->
+      <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-accent" data-design-text-token="title-md">راهنمای مشتریان</h3>
+        <ul class="flex flex-col gap-2">
+          <li><a href="../info/AbagiGalleryInfo.html#size-guide" class="font-body text-body-md text-surface-container-high hover:text-on-primary transition duration-state-change">راهنمای خرید</a></li>
+          <li><a href="../info/AbagiGalleryInfo.html#rules" class="font-body text-body-md text-surface-container-high hover:text-on-primary transition duration-state-change">اطلاعات ارسال سفارش</a></li>
+          <li><a href="../info/AbagiGalleryInfo.html#rules" class="font-body text-body-md text-surface-container-high hover:text-on-primary transition duration-state-change">قوانین و مقررات</a></li>
+          <li><a href="../info/AbagiGalleryInfo.html#contact" class="font-body text-body-md text-surface-container-high hover:text-on-primary transition duration-state-change">تماس با ما</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact & Social -->
+      <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-accent" data-design-text-token="title-md">ارتباط با ما</h3>
+        <p class="font-body text-body-md text-surface-container-high" data-design-text-token="body-md">ارسال سفارش به سراسر ایران با بسته‌بندی اختصاصی گالری</p>
+        <div class="flex items-center gap-gutter-md pt-gutter-xs">
+          <a href="../info/AbagiGalleryInfo.html#contact" class="font-label text-label-sm text-surface-container-high hover:text-accent transition duration-state-change">اینستاگرام</a>
+          <a href="../info/AbagiGalleryInfo.html#contact" class="font-label text-label-sm text-surface-container-high hover:text-accent transition duration-state-change">تلگرام</a>
+          <a href="../info/AbagiGalleryInfo.html#contact" class="font-label text-label-sm text-surface-container-high hover:text-accent transition duration-state-change">واتساپ</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-outline/30">
+      <div class="max-w-[1280px] mx-auto px-page-margin py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <p class="font-label text-label-sm text-surface-container-high" data-design-text-token="label-sm">© ۱۴۰۵ آباجی گالری (ABAGI GALLERY). تمامی حقوق محفوظ است.</p>
+        <p class="font-label text-label-sm text-surface-container-high" data-design-text-token="label-sm">پشتیبانی درگاه پرداخت بانکی و کارت‌به‌کارت</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var persianDigits = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
+      function toPersian(num) {
+        return String(num).replace(/\d/g, function (d) { return persianDigits[Number(d)]; });
+      }
+
+      var searchBtn = document.getElementById('search-toggle-btn');
+      var searchDrawer = document.getElementById('search-drawer');
+      var searchCloseBtn = document.getElementById('search-close-btn');
+      if (searchBtn && searchDrawer) {
+        searchBtn.addEventListener('click', function () {
+          searchDrawer.hidden = !searchDrawer.hidden;
+        });
+      }
+      if (searchCloseBtn && searchDrawer) {
+        searchCloseBtn.addEventListener('click', function () {
+          searchDrawer.hidden = true;
+        });
+      }
+
+      var storedCount = parseInt(localStorage.getItem('abagi_cart_count'), 10);
+      var cartCount = isNaN(storedCount) ? 2 : storedCount;
+      var cartCountText = document.getElementById('cart-count-text');
+      var cartBtn = document.getElementById('cart-btn');
+      var toast = document.getElementById('cart-toast');
+      var toastText = document.getElementById('cart-toast-text');
+      var toastTimer = null;
+
+      function syncCartBadge() {
+        var pNum = toPersian(cartCount);
+        if (cartCountText) cartCountText.textContent = pNum;
+        if (cartBtn) cartBtn.setAttribute('aria-label', 'سبد خرید، ' + pNum + ' کالا');
+      }
+      syncCartBadge();
+
+      var addButtons = document.querySelectorAll('.add-to-cart-btn');
+      addButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          cartCount += 1;
+          localStorage.setItem('abagi_cart_count', String(cartCount));
+          syncCartBadge();
+          if (toast && toastText) {
+            var name = btn.getAttribute('data-product') || 'محصول';
+            toastText.textContent = '«' + name + '» به سبد خرید اضافه شد';
+            toast.hidden = false;
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(function () { toast.hidden = true; }, 2600);
+          }
+        });
+      });
+    })();
+  </script>
+
+
+
+</body></html>
